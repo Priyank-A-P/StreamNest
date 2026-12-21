@@ -1,14 +1,15 @@
 # StreamNest (Android, Java)
 
-Free, ad-free DLNA/UPnP media server. Direct Play only (raw bytes, HTTP 206 range requests), no transcoding.
+Free, ad-free DLNA/UPnP media server for Android. Direct Play only (raw bytes, HTTP 206 range requests), no transcoding.
 
-## What's new in v2
-- Media tab is a folder browser that mirrors your phone's storage. Nothing is shared until you switch a folder on.
-- Folder on = all its files and subfolders on; every file and subfolder has its own switch.
-- Settings > Separate files by type (off by default) splits Media into Videos / Music / Photos.
-- Soft-UI (neumorphic) design: shadows are drawn once into a tiny bitmap and 9-sliced, so it stays light on low-end phones.
-- New name and logo, Poppins font (bundled, ~470 KB), rewritten manual and onboarding.
+## Features
+
+- **Folder-based media browser:** Mirrors your phone's storage. Nothing is shared until you switch a folder on.
+- **Granular sharing controls:** Switching a folder on enables all its files and subfolders; every file and subfolder also has its own switch.
+- **Organize by type:** `Settings > Separate files by type` (off by default) splits Media into Videos / Music / Photos.
+- **Lightweight soft-UI (neumorphic) design:** Shadows are drawn once into a small bitmap and 9-sliced so the app stays smooth on low-end phones.
+- **Bundled Poppins font** (~470 KB), built-in manual, and onboarding flow.
 
 ## Build
-Open in Android Studio, sync, run. Same package id as before (`com.localdlna.server`), so it installs over v1.
-Note: shared-folder switches are new, so you start with everything off.
+
+Open in Android Studio, sync Gradle, and run on your device or emulator.
