@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="Neu">
+        <attr name="neuStyle" format="enum">
+            <enum name="raised" value="0" />
+            <enum name="inset" value="1" />
+            <enum name="button" value="2" />
+            <enum name="flat" value="3" />
+        </attr>
+        <attr name="neuRadius" format="dimension" />
+        <attr name="neuPad" format="dimension" />
+        <attr name="neuAccent" format="boolean" />
+    </declare-styleable>
+</resources>

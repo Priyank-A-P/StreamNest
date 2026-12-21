@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StreamNest</string>
+    <string name="tagline">Your media, on every screen</string>
+    <string name="ob1_title">Allow media access</string>
+    <string name="ob1_body">StreamNest needs to see the folders on your phone. Nothing is shared yet. After setup, open the Media tab and switch on only the folders you want to beam.</string>
+    <string name="ob2_title">Alerts and background run</string>
+    <string name="ob2_body">Notifications let you start, stop and restart the server from the status bar, and tell you when a new device connects. Unrestricted battery use keeps a movie playing when the screen is locked.</string>
+    <string name="ob3_title">Connect and play</string>
+    <string name="ob3_body">Put your phone and TV on the same Wi-Fi. Tap the power button on Home, then open VLC on the TV and look under Local Network.</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_horizontal" android:orientation="vertical" android:padding="24dp">
+        <com.localdlna.server.NeuLayout
+            android:layout_width="120dp" android:layout_height="120dp" android:layout_marginTop="24dp"
+            android:gravity="center" app:neuPad="12dp" app:neuRadius="100dp" app:neuStyle="raised">
+            <ImageView android:id="@+id/ob_icon" android:layout_width="44dp" android:layout_height="44dp" android:importantForAccessibility="no" />
+        </com.localdlna.server.NeuLayout>
+        <TextView android:id="@+id/ob_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:gravity="center" android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold" />
+        <TextView android:id="@+id/ob_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:gravity="center" android:lineSpacingMultiplier="1.15" android:textColor="@color/text_secondary" android:textSize="14sp" />
+        <com.localdlna.server.NeuButton android:id="@+id/ob_btn_a" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26dp" app:neuAccent="true" />
+        <com.localdlna.server.NeuButton android:id="@+id/ob_btn_b" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" />
+    </LinearLayout>
+</ScrollView>
