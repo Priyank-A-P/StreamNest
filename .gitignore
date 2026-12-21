@@ -4,3 +4,12 @@ build/
 local.properties
 .idea/
 captures/
+# Android signing files
+*.jks
+*.keystore
+keystore.properties
+
+# Build files
+.gradle/
+build/
+app/build/
